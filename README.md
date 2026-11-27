@@ -138,4 +138,4 @@ scripts/build-shaders.sh
 
 ## License
 
-MIT © 2026 Odin Studio
+MIT © 2026 Semih Aslan
