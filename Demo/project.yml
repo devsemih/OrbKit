@@ -1,0 +1,24 @@
+name: OrbDemo
+options:
+  bundleIdPrefix: com.odinstudio
+  deploymentTarget:
+    macOS: "15.0"
+packages:
+  OrbKit:
+    path: ..
+targets:
+  OrbDemo:
+    type: application
+    platform: macOS
+    sources: [OrbDemo]
+    dependencies:
+      - package: OrbKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.odinstudio.orbdemo
+        GENERATE_INFOPLIST_FILE: YES
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        SWIFT_VERSION: "5.0"
