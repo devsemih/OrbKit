@@ -23,6 +23,8 @@ Every app is adding an assistant, and most of them still say "thinking" with a s
 
 ## Install
 
+Requires iOS 17, macOS 14 or visionOS 1, and Xcode 15 or later.
+
 In Xcode, choose **File › Add Package Dependencies…** and enter:
 
 ```
